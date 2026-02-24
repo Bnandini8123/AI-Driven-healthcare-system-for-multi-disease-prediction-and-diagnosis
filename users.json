@@ -1,0 +1,18 @@
+{
+  "d900327@gmail.com": {
+    "email": "d900327@gmail.com",
+    "password_hash": "scrypt:32768:8:1$sfniRNzYliL3eBiF$09ba42c4489d1152fbd678cc5ab00695e07dd4ba8af44f9ecea835e0e0493a51720d95ebb6be4f99e82d5a6b89348ab072de73944d898a7708c9f55d50c96263",
+    "username": "D sanjana",
+    "phone": "8296903055",
+    "address": "Kurugodu",
+    "created_at": "2025-11-14T14:56:09.512784"
+  },
+  "arathihm6@gmail.com": {
+    "email": "arathihm6@gmail.com",
+    "password_hash": "scrypt:32768:8:1$BaYhmX9VyGE01T1d$c6709f45b6625f39b4bd9979e700d7dce71d7445da87e12eb0243c458156cab8b501f7f839e553d1a95655b070f181a786abd9dc3572301eca7e2cf31bc3a6b8",
+    "username": "Arathi H m",
+    "phone": "7624963289",
+    "address": "GL halli",
+    "created_at": "2025-11-30T06:57:43.446044"
+  }
+}
